@@ -1,0 +1,12 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+*.lock
+*.lockb
+package-lock.json
+pnpm-lock.yaml
